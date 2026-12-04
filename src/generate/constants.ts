@@ -76,6 +76,11 @@ export const PDF_STYLE_OVERRIDE = `
     }
 
     @media print {
+        .yfm .yfm-table-container > table[data-header-rows] > thead {
+            display: table-header-group;
+            break-inside: avoid;
+        }
+
         /* Prevent double page-break: pdf-page-wrapper has page-break-after: always,
            and h1/h2[data-original-article] inside it gets page-break-before: always
            from print.css — two adjacent breaks create a blank page. */
