@@ -89,6 +89,11 @@ export const PDF_STYLE_OVERRIDE = `
             display: none !important;
         }
 
+        .pdf .yfm-tab-panel {
+            /* Keep every visible panel in the print flow. */
+            position: relative;
+        }
+
         .pdf .no-break {
             page-break-inside: avoid !important;
             break-inside: avoid !important;
