@@ -17,8 +17,8 @@ const moduleRules = {
             test: /\.js$/,
             use: 'raw-loader',
             include: [
-                resolve('./node_modules/@diplodoc/transform/dist/js/yfm.js'),
-                resolve('./node_modules/@diplodoc/transform/dist/js/print.js'),
+                require.resolve('@diplodoc/transform/runtime'),
+                require.resolve('@diplodoc/transform/runtime/print'),
             ],
         },
     ],

@@ -2,13 +2,13 @@ import {existsSync, readFileSync, writeFileSync} from 'fs';
 import {dirname, join, relative} from 'path';
 
 // @ts-ignore
-import yfmPrintStyles from '@diplodoc/transform/dist/css/print.css';
+import yfmJS from '@diplodoc/transform/runtime';
 // @ts-ignore
-import yfmStyles from '@diplodoc/transform/dist/css/yfm.css';
+import yfmPrintJS from '@diplodoc/transform/runtime/print';
 // @ts-ignore
-import yfmPrintJS from '@diplodoc/transform/dist/js/print.js';
+import yfmStyles from '@diplodoc/transform/styles';
 // @ts-ignore
-import yfmJS from '@diplodoc/transform/dist/js/yfm.js';
+import yfmPrintStyles from '@diplodoc/transform/styles/print';
 import {PDFDocument, rgb} from 'pdf-lib';
 
 import {
