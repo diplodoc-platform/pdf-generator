@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.1.0](https://github.com/diplodoc-platform/pdf-generator/compare/v2.0.0...v2.1.0) (2026-12-04)
+
+
+### Features
+
+* **pdf:** use Transform 5 print assets ([fb3bb22](https://github.com/diplodoc-platform/pdf-generator/commit/fb3bb22bcbe8ecc9b4e98e958261cd7d8b29e6de))
+
+
+### Bug Fixes
+
+* **pdf:** keep printed tab panels in flow ([172efb5](https://github.com/diplodoc-platform/pdf-generator/commit/172efb5e23052d105ef13ac531c02fa18d83dcb0))
+* **pdf:** repeat multiline table headers on each page ([56de42b](https://github.com/diplodoc-platform/pdf-generator/commit/56de42bb55eaeb7ad9da25074e88582cb6d0a84d))
+
 ## [2.0.0](https://github.com/diplodoc-platform/pdf-generator/compare/v1.5.9...v2.0.0) (2026-11-05)
 
 
