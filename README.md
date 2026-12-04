@@ -58,6 +58,7 @@ Examples of generated pdf pages with custom headers and footers are available on
 * Node.js >= 24 and npm >= 11.5.1 to build the package
 * graphicsmagick
 * ghostscript
+* Poppler (`pdftotext`)
 
 #### Don't have graphicsmagick and ghostscript yet?
 
