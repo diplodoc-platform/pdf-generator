@@ -16,7 +16,7 @@ jobs:
       - run: sudo apt-get install graphicsmagick
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           registry-url: 'https://registry.npmjs.org'
       - run: npm ci
       - name: Run linter
@@ -39,3 +39,14 @@ jobs:
       - name: Fail if tests failed
         if: steps.tests.outcome == 'failure'
         run: exit 1
+      - name: Pack built npm artifact
+        run: npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 18
+      - name: Check npm artifact on Node.js 18
+        run: |
+          mkdir "$RUNNER_TEMP/pdf-generator-consumer"
+          cd "$RUNNER_TEMP/pdf-generator-consumer"
+          npm install --engine-strict --ignore-scripts "$RUNNER_TEMP"/diplodoc-pdf-generator-*.tgz
+          ./node_modules/.bin/pdf-generator --version

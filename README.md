@@ -55,7 +55,7 @@ Examples of generated pdf pages with custom headers and footers are available on
 
 ### Prerequisites
 
-* node >= 18.x
+* Node.js >= 24 and npm >= 11.5.1 to build the package
 * graphicsmagick
 * ghostscript
 
